@@ -1,0 +1,330 @@
+/* --- 1. GLOBAL & RESET --- */
+:root {
+  --bg-light: #f3f2ee;
+  --text-dark: #111111;
+  --border-gray: #e5e5e5;
+  --placeholder-gray: #d1d1d1;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--text-dark);
+}
+
+/* --- 2. THE LOGO BOX (X-style) --- */
+.logo-box {
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--text-dark);
+  position: relative;
+  background: #ebebeb;
+  flex-shrink: 0;
+}
+
+.logo-box::before, .logo-box::after {
+  content: '';
+  position: absolute;
+  width: 140%;
+  height: 1px;
+  background: var(--placeholder-gray);
+  top: 50%;
+  left: -20%;
+}
+
+.logo-box::before { transform: rotate(45deg); }
+.logo-box::after { transform: rotate(-45deg); }
+
+/* --- 3. NAVBAR --- */
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #fff;
+  border-bottom: 1px solid var(--border-gray);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.nav-links li {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.nav-utilities {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.cart-wrapper {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+  background: #000;
+  color: #fff;
+  font-size: 10px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- 4. HERO SECTION --- */
+.hero-section {
+  background-color: var(--bg-light);
+  display: flex;
+  padding: 80px 8%;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 500px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.trend-label {
+  font-size: 11px;
+  font-weight: 800;
+  color: #e53637;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 900;
+  line-height: 1.1;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero-btn {
+  background: #111;
+  color: #fff;
+  padding: 16px 35px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hero-image-area .placeholder-box {
+  width: 450px;
+  height: 450px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+/* --- 5. COLLECTIONS SECTION (ALIGNED) --- */
+.collections-section {
+  padding: 60px 8%;
+  background-color: #ffffff;
+}
+
+.collections-container {
+  display: grid;
+  /* Track 1: 1.5fr (Women), Track 2: 1fr (Kids), Track 3: 1fr (Gifts) */
+  grid-template-columns: 1.5fr 1fr 1fr;
+  grid-template-rows: 260px 260px; /* Two equal rows */
+  gap: 30px;
+  width: 100%;
+}
+
+.collection-card {
+  background-color: #f3f2ee;
+  padding: 30px;
+  position: relative;
+  display: flex;
+}
+
+/* WOMEN: Spans Row 1 and Row 2 on the Left */
+.women-card {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* MEN: Spans Column 2 and Column 3 on the Top */
+.men-card {
+  grid-column: 2 / 4; /* THIS IS THE FIX: Spans across Kids and Gift cards */
+  grid-row: 1 / 2;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* KIDS: Bottom Middle */
+.kids-card {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* GIFT: Bottom Right */
+.gift-card {
+  grid-column: 3 / 4;
+  grid-row: 2 / 3;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+/* Inner Card Styling to match wireframe */
+.collection-card h3 {
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.card-btn {
+  background: none;
+  border-bottom: 2px solid #111;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  width: fit-content;
+  padding-bottom: 4px;
+}
+
+.placeholder-img {
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.large-img {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.small-img {
+  width: 120px;
+  height: 120px;
+}
+/* Image Placeholders (The 'X' boxes) */
+.placeholder-img {
+  background: #fff;
+  border: 1px solid #ddd;
+  position: relative;
+}
+
+.large-img {
+  width: 100%;
+  height: 300px;
+  margin-top: 20px;
+}
+
+.small-img {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+}
+
+.x-line {
+  position: absolute;
+  width: 140%;
+  height: 1px;
+  background: #eee;
+  top: 50%;
+  left: -20%;
+}
+.x-line:nth-child(1) { transform: rotate(45deg); }
+.x-line:nth-child(2) { transform: rotate(-45deg); }
+
+/* --- 6. PRODUCT GRID --- */
+.product-section {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.product-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  font-weight: 800;
+  color: #b7b7b7;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  color: #111;
+  border-bottom: 2px solid #e53637;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.product-card {
+  text-align: left;
+}
+
+.product-image-wrapper {
+  background: #f2f2f2;
+  aspect-ratio: 3/4;
+  margin-bottom: 15px;
+}
+
+/* --- 7. FOOTER --- */
+.footer-section {
+  background: #111;
+  color: #fff;
+  padding: 70px 8% 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  gap: 50px;
+}
+
+.footer-column h4 {
+  font-size: 13px;
+  color: #fff;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-column ul {
+  list-style: none;
+  color: #b7b7b7;
+  font-size: 13px;
+}
