@@ -5,7 +5,7 @@ const Collections = () => {
     <section className="collections-section">
       <div className="collections-container">
         
-        {/* 1. Women - Tall card on the left */}
+    
         <div className="collection-card women-card">
           <div className="card-content">
             <h3>WOMEN COLLECTION</h3>
@@ -25,7 +25,7 @@ const Collections = () => {
   <div className="placeholder-img small-img"></div>
 </div>
 
-        {/* 3. Kids - Bottom middle */}
+        
         <div className="collection-card kids-card">
           <div className="card-content">
             <h3>KIDS COLLECTION</h3>
@@ -34,7 +34,7 @@ const Collections = () => {
           <div className="placeholder-img small"></div>
         </div>
 
-        {/* 4. Gift Cards - Bottom right */}
+       
         <div className="collection-card gift-card">
           <div className="card-content">
             <h3>GIFT CARDS</h3>

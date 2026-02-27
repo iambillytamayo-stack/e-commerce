@@ -4,7 +4,6 @@ import { Star, Heart } from 'lucide-react';
 const ProductGrid = () => {
   const [activeTab, setActiveTab] = useState('ALL');
 
-  // Sample data to fill the grid
   const products = [
     { id: 1, name: 'Hoodie', price: 15, category: 'Unisex', rating: 5 },
     { id: 2, name: 'T-Shirts', price: 12, category: 'Unisex', rating: 4 },
@@ -20,7 +19,6 @@ const ProductGrid = () => {
     <section className="product-section">
       <h2 className="section-title">OUR TRENDY PRODUCTS</h2>
       
-      {/* Tabs */}
       <div className="product-tabs">
         {['ALL', 'NEW ARRIVALS', 'BEST SELLER', 'TOP RATED'].map((tab) => (
           <button 
@@ -33,7 +31,7 @@ const ProductGrid = () => {
         ))}
       </div>
 
-      {/* Grid */}
+      
       <div className="products-container">
         {products.map((product) => (
           <div key={product.id} className="product-card">

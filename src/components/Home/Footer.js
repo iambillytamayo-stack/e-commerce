@@ -5,7 +5,7 @@ const Footer = () => {
   return (
     <footer className="footer-section">
       <div className="footer-container">
-        {/* Brand & Newsletter Column */}
+        
         <div className="footer-column brand-col">
           <div className="logo-box footer-logo">
             <div className="logo-line line-1"></div>
@@ -20,7 +20,6 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Links Columns */}
         <div className="footer-column">
           <h4>SHOPPING</h4>
           <ul>
@@ -30,7 +29,6 @@ const Footer = () => {
             <li>Sale</li>
           </ul>
         </div>
-
         <div className="footer-column">
           <h4>SHOPPING</h4>
           <ul>
@@ -40,8 +38,6 @@ const Footer = () => {
             <li>Return & Exchanges</li>
           </ul>
         </div>
-
-        {/* Social & Payment Column */}
         <div className="footer-column">
           <h4>NEWLETTER</h4>
           <p>Be the first to know about new arrivals, look books, sales & promos!</p>
@@ -53,7 +49,6 @@ const Footer = () => {
           </div>
         </div>
       </div>
-      
       <div className="footer-bottom">
         <p>© 2026 E-Store. Designed by Gemini AI</p>
       </div>

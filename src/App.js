@@ -13,7 +13,6 @@ function App() {
       <Collections />
       <ProductGrid />
       <Footer />
-      {/* Deal of the Week and Footer would go here */}
     </div>
   );
 }
